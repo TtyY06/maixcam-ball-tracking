@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# MaixCAM / MaixPy 打包与缓存
+dist/*.zip
+!dist/.gitkeep
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地标定与调参产物（各台设备不同，不入库）
+*.json
+!app.yaml
+tracker_config.json
