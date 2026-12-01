@@ -1,0 +1,8 @@
+id: pingheng456_sj_640_180
+name: pingheng456_sj_640_180
+version: 1.0.0
+author: TtyY
+icon: app.png
+desc: 钢球视觉定位 320x90 / MJPEG 640x180
+files:
+  - main.py
